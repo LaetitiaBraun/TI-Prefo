@@ -128,3 +128,7 @@ p {
     text-decoration: none;
     color: darkred;
 }
+
+.image-2{
+    border-radius: 40px;
+}
