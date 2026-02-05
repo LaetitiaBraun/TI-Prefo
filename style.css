@@ -18,7 +18,7 @@ nav {
     text-align: center;
     background-color: black;
     color: white;
-    margin-top: 425px;
+    margin-top: -5px;
     padding: 20px;
 }
 
@@ -37,7 +37,7 @@ button div  {
 .button-1 {
    background-color: lightgray;
    position: fixed;
-   margin-top: -389px;
+   margin-top: -840px;
 }
 
 .button-2{
@@ -105,12 +105,18 @@ p {
     background-color: lightgray;
     margin-bottom: 20px;
     padding: 80px;
+    margin-right: 20px;
+    height: 400px;
+    width: 300px;
 }
 
 .box-2{
     background-color: lightgray;
     margin-bottom: 20px;
     padding: 75px;
+    margin-right: 20px;
+    height: 400px;
+    width: 300px;
 }
 
 .body-Greg{
