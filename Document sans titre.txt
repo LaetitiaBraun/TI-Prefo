@@ -1,0 +1,81 @@
+﻿Rapport d’entreprise:
+Étant modèle photo, j’ai beaucoup de contact sur instagram et il se trouve que ce développeur web fait également de la photographie. Le développeur Web ne m’a pas beaucoup parlé de son entreprise, pour être honnête, je n’y avais plus pensé aussi.
+Il travaille au Clinique Saint Luc de Bouge depuis 3 ans et demi.
+Ils se situent à Namur au 8 Rue Saint-Luc et sont joignables par téléphone au 081 20 91 11.
+Ils sont, actuellement, 5-6 dans l’équipe des développeurs Web.
+
+
+
+
+
+
+Mon Organigramme:
+  
+
+
+
+________________
+Organigramme de la clinique:
+________________
+  Questions à poser à un Web développeur:
+
+
+Questions:
+1. Depuis combien de temps es-tu Développeur Web ?
+2. Comment es-tu devenu Web développeur ?
+3. Qu’est-ce qui t’a donné envie de faire ce métier ?
+4. Tu as suivi une formation ou tu as appris par toi-même ?
+5. Selon toi, il faut combien de temps pour être vraiment à l’aise dans ce domaine ?
+6. C’est un boulot que tu fais par passion, ou tu t’y es mis pour une autre raison ?
+7. Aujourd’hui tu travailles en entreprise ou en freelance ? Et qu’est-ce qui t’a fait choisir ça ?
+8. Tu bosses surtout avec quels langages ou quelles technologies ?
+9. À ton avis, un débutant peut espérer quel salaire au début en net ?
+10. Tu aurais des conseils pour bien apprendre et progresser rapidement ?
+11. Et pour se faire recruter, qu’est-ce que les entreprises regardent le plus chez quelqu’un ?
+
+
+________________
+
+
+Réponses:
+1. J'exerce le métier de développeur web avec une expérience de trois ans et demi.
+2. Mon parcours a débuté par l'infographie dans la section pré-presse, suivi d'une formation en photographie en cours du soir. N'ayant pas trouvé d'emploi dans ces domaines, j'ai finalement entrepris une formation en développement web, toujours en cours du soir.
+3. Initialement, j'ai étudié Flash durant ma formation en infographie. Après avoir échoué à l'examen, je me suis réorienté. Quelques années plus tard, je suis revenu naturellement vers le développement web, un domaine qui m'a toujours passionné et vers lequel j'aspirais.
+4. J'ai combiné une formation en ligne avec des cours du soir, obtenant ainsi un brevet officiel de développeur web.
+5. Le développement demande des années de pratique continue, nécessitant une mise à jour constante des connaissances et l'acquisition de nouvelles compétences. Se spécialiser dans un langage spécifique est souvent préférable, car cela facilite grandement l'apprentissage d'autres langages par la suite.
+6. Ma motivation pour ce métier est une pure et simple passion.
+7. Je préfère travailler en entreprise. Ayant expérimenté le statut de freelance dans la photographie, j'ai constaté qu'il fallait une forte fibre commerciale. De plus, n'étant pas véhiculée, la tâche était compliquée. J'apprécie grandement l'ambiance et la dynamique du travail en équipe.
+8. Actuellement, au travail, nous utilisons principalement Python (avec le framework Django) et Vue JS. Certaines applications plus anciennes sont en Java ou d'autres langages. Pour le nouveau Dossier Patient Informatisé, nous travaillons avec XML et XCL. Personnellement, j'ai une préférence marquée pour PHP et Laravel.
+9. À mes débuts dans la profession, j'avais un salaire net de 2 500 €.
+10. Il est crucial d'être assidu pendant la formation. Il ne faut pas hésiter à prendre de l'avance, à pratiquer de manière autonome et à se lancer dans des projets personnels pour s'entraîner efficacement.
+11. Pour un entretien, l'essentiel est d'être bien préparé et de maîtriser parfaitement les langages techniques requis.
+________________
+
+
+Ma présentation:
+Du plus loin que je me souvienne j’ai toujours été sur les ordinateurs, grâce à mon père j’ai acquis toutes les connaissances que j’ai actuellement, mon père était commercial chez Geutebrük dans la sécurité. Mes années de primaires n’ont pas été glorieuses, harcèlement, retard, difficultés, j’ai été en type 8 pendant 6 ans. J’ai finalement réussi à avoir mon CEB en première secondaire différencié malgré le harcèlement continu (dans toutes les écoles où j’ai été). En secondaire j’ai d’abord été en gestion de l’entreprise, où j’ai très vite compris que ce n’était pas fait pour moi. Ensuite j’ai été en travaux de bureau, car mes parents voulaient que je devienne secrétaire. J’ai finalement arrêté l’école en 4e secondaire, la même année où je suis partie de chez mes parents car beaucoup de mésentente et de rancœur. Après ça je me suis inscrite au CPAS car je n’avais pas de revenus à part l’argent de poche que je me faisais grâce au cours de piano que je donnais. J’ai, par la suite, commencé une formation en soin animalier à l’IFAPME de Liège, au début nous avions cours en présentiel, malheureusement, plus tard, les cours étaient donnés en distanciel, j’ai lâché au bout d’un moment. Après ce nouvel échec dans ma vie, j’ai essayé une formation en ligne en développement Web, que j’ai aussi lâchée car je n’avais pas de soutiens et j’étais dans une très mauvaise période. Grâce au CPAS j’ai eu un article 60 dans une ASBL qui s’appelle Fobagra. Là-bas j’ai eu des formations tous les lundis pour mieux connaître la Suite Office, etc. Le restant de la semaine nous gérions des EPN (Espace Public Numérique) partout à Bruxelles et nous avions également dû préparer des cours que nous donnions souvent à des personnes âgées mais parfois à des jeunes. Puis pendant les années qui ont suivi je me suis consacrée à mon activité de modèle photo, j’ai continué à donner des cours de piano et aujourd'hui me voilà, en formation de développement Web. Comme j’ai toujours aimé l'information, que j’ai baigné dedans depuis mon plus jeune âge et que la formation en ligne que j’avais essayée m'avait quand-même plu, je me suis jetée à l’eau. Je trouve que créer des sites internets est amusant et enrichissant. Plus tard, mon objectif serait de devenir indépendante, mais si la vie en décide autrement, devenir formatrice me plairait également, j’aime donner des cours de piano et les cours que j’ai donnés chez fobagra m’ont beaucoup plu.
+________________
+Présentation de Gregory:  
+
+
+Depuis mes études en infographie, j'ai développé un intérêt pour le web, les nouvelles technologies et l'image.
+Ce qui m'a conduit à obtenir un diplôme de photographe et ensuite, plus récemment, un brevet de développeur web en 2020.
+J'ai pu consolider mes connaissances en me formant aux bases de la programmation et transmettre celles-ci durant 3 ans comme formateur numérique chez Interface3.namur.
+
+
+Le développement web est, pour moi, toujours l'occasion de découvrir de nouvelles librairies, de tester de nouveaux frameworks ou simplement de programmer pour le plaisir, notamment pour m'aider sur des tâches ou des animations dans le cadre d'un jeu roleplay médiéval sur navigateur. 
+
+
+J'aime autant l'analyse d'un projet afin de proposer des solutions fonctionnelles en backend, que l'adaptation du frontend afin de rendre l'expérience utilisateur plus agréable.
+________________
+Conclusion:
+
+
+J'ai pris beaucoup de plaisir à réaliser cette interview. Il était très intéressant d'avoir un aperçu concret et direct du quotidien d'une personne qui exerce ce métier. Cette discussion a été extrêmement bénéfique, car elle m'a définitivement confortée dans l'idée que le développement web est le domaine qui me plaît et dans lequel je souhaite évoluer professionnellement.
+
+Codes couleurs : #fff8dc, #ffe4b4, #f5deb3
+#1e90ff, #40e0d0, #00ffff
+
+J'ai pensé à une idée en plus c'est ajouté un lien vers mon site sur ma presentation mais le designer sous forme de bouton. Pour ça tu peux mettre une classe btn et pour le css tu mets text-decoration à none pour enlever le souligné du lien, un background-color, un arrondi et cursor:pointer pour avoir l'icone de la souris qui change. Puis un .btn:hover avec une autre couleur en background et le cursor:pointer. Si tu as le temps bien sûr
+
+https://greg-gv.name/?fbclid=PAT01DUAPxJfZleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacbkhLFWa35scoB8pTvuTRdGFbWAFa2YlSjYvJ0eyTS-8dIErEy2Mdza79zzw_aem_u7BucDFOFFv4eC5c0wPODA
