@@ -3,6 +3,7 @@ body {
     align-items: center;
     width: 1024px;
     margin: auto;
+    margin-top: -15px;
 }
 
 header {
