@@ -116,6 +116,7 @@ p {
     height: 400px;
     width: 300px;
     background-image: url(../Images/Gregory2.png);
+    color: white;
     font-weight:bolder;
 }
 
@@ -138,6 +139,8 @@ p {
     height: 400px;
     width: 300px;
     font-weight:bolder;
+    background-image: url(../Images/Laetitia2.png);
+    color: white;
 }
 
 .box-4{
@@ -148,6 +151,7 @@ p {
     height: 400px;
     width: 300px;
     font-weight:bolder;
+    background-image: url(../Images/sailboat-673555_1280.jpg);
 }
 
 .body-Greg {
