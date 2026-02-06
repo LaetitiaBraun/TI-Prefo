@@ -9,6 +9,9 @@ body {
 header {
     text-align: center;
     background-color: lightgray;
+    font-weight: bold;
+    background-image: url(../Images/banner-5199550_1280.jpg);
+    color: white;
 }
 
 nav {
@@ -111,9 +114,28 @@ p {
     margin-right: 20px;
     height: 400px;
     width: 300px;
+    background-image: url(../Images/Site-logo-color.png);
 }
 
 .box-2 {
+    background-color: lightgray;
+    margin-bottom: 20px;
+    padding: 80px;
+    margin-right: 20px;
+    height: 400px;
+    width: 300px;
+}
+
+.box-3{
+    background-color: lightgray;
+    margin-bottom: 20px;
+    padding: 75px;
+    margin-right: 20px;
+    height: 400px;
+    width: 300px;
+}
+
+.box-4{
     background-color: lightgray;
     margin-bottom: 20px;
     padding: 75px;
