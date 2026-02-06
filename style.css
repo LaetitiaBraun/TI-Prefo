@@ -115,6 +115,7 @@ p {
     height: 400px;
     width: 300px;
     background-image: url(../Images/Gregory2.png);
+    font-weight:bolder;
 }
 
 .box-2 {
@@ -125,6 +126,7 @@ p {
     height: 400px;
     width: 300px;
     background-image: url(../Images/Site-logo-color2.png);
+    font-weight:bolder;
 }
 
 .box-3{
@@ -134,6 +136,7 @@ p {
     margin-right: 20px;
     height: 400px;
     width: 300px;
+    font-weight:bolder;
 }
 
 .box-4{
@@ -143,6 +146,7 @@ p {
     margin-right: 20px;
     height: 400px;
     width: 300px;
+    font-weight:bolder;
 }
 
 .body-Greg {
