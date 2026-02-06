@@ -156,6 +156,7 @@ p {
 .text {
     text-decoration: none;
     color: darkred;
+    font-weight:bolder;
 }
 
 .image-2 {
